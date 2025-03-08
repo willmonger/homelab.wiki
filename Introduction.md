@@ -1,0 +1,1 @@
+This repository will be used to document my homelab. Feel free to take a look around at what I have.
