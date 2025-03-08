@@ -2,9 +2,11 @@ Site A:
 
 - Proxmox server
   - Virtual Machines  
-    - 2x Windows server 2022 Domain Controllers
+    - 2x Domain Controllers
+      - Windows Server 2022
       - Forwarders set to Google and Pihole
-    - Windows server 2022 Fileserver
+    - Fileserver
+      - Windows Server 2022
       - SMB shares and print server.
     - Nextcloud 29
       - Ubuntu server LTS 20.04.6
@@ -12,7 +14,8 @@ Site A:
       - PHP 8.3
       - Local SQL service
       - Local Redis service
-    - Windows server 2022 Remote Desktop
+    - Remote Desktop Server
+      - Windows Server 2022
       - Experimental VM for Session and VDI based RDPs.
     -  Pterodactyl (Wing)
       - Ubuntu server LTS 20.04.6
