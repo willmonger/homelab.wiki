@@ -21,8 +21,8 @@ Site A:
   - CPU FAN: 2x Noctua NH-D9 DX-3647 4U
   - RAM: 8x32gb Crucial PC4-21300 2666MHz RDIMM
   - Storage: 
-    - 10x 4TB Crucial MX500 
-    - 4x 4TB Samsung 870 EVO
+    - 10x 4TB Crucial MX500 (RAIDZ1 ZFS Pool)
+    - 4x 4TB Samsung 870 EVO (RAIDz1 ZFS Pool)
     - 1x 8TB Western Digital Easystore (PBS Backup)
   - PSU: Seasonic Focus GX-1000
   - Controllers: Lsi Logic 179356 Controller & LSI Broadcom SAS 9300-8i
