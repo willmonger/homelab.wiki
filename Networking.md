@@ -1,6 +1,8 @@
 Site A <---> Site B
 - Wireguard site-to-site configuration through Pfsense
   - Gateway: 10.0.80.0/31
+- pfBLockerNG
+- Suricata 
 
 Site A VLANS:
 - Clients (10) 10.0.10.0/24
