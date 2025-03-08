@@ -6,7 +6,7 @@ Site A:
   - Motherboard: Asus Maximus XIII
   - CPU: i7-6700k
   - CPU FAN: Noctua NH-L9i
-  - RAM: 2x16GB Corsair Vengeance
+  - RAM: 2x16GB = 32GB Corsair Vengeance
   - Storage: 2TB Samsung 870 Evo
   - NIC: H!Fiber 10Gb SFP+ PCI-E Network Card NIC
 - MikroTik CRS309-1G-8S+in (Aggregation Switch) 
@@ -19,7 +19,7 @@ Site A:
   - Motherboard: Supermicro X11DPH-T Intel C622
   - CPU: 2x INTEL XEON PROCESSOR GOLD 6152
   - CPU FAN: 2x Noctua NH-D9 DX-3647 4U
-  - RAM: 8x32gb Crucial PC4-21300 2666MHz RDIMM
+  - RAM: 8x32GB = 256GB Crucial PC4-21300 2666MHz RDIMM
   - Storage: 
     - 10x 4TB Crucial MX500 (RAIDZ2 ZFS Pool)
       - Used for media.
