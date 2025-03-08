@@ -33,7 +33,7 @@ Site A:
       - DNS filtering
       - Running all green block lists on https://firebog.net/
     - Samba
-      - Shares out ZFS pools to VMs
+      - Shares out ZFS pools and storage drives to VMs
     - Unifi Network Controller
     - LanCache
       - Caches Steam game downloads
