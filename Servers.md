@@ -1,0 +1,39 @@
+Site A:
+
+- Proxmox server
+  - Virtual Machines  
+    - 2x Windows server 2022 Domain Controllers
+      - Forwarders set to Google and Pihole
+    - Windows server 2022 Fileserver
+      - SMB shares and print server.
+    - Nextcloud 29
+      - Ubuntu server LTS 20.04.6
+      - Apache2
+      - PHP 8.3
+      - Local SQL service
+      - Local Redis service
+    - Windows server 2022 Remote Desktop
+      - Experimental VM for Session and VDI based RDPs.
+    -  Pterodactyl (Wing)
+      - Ubuntu server LTS 20.04.6
+    - Proxmox Backup Server
+      - Ubuntu server LTS 20.04.6
+    - MGMT
+      - Windows 11
+      - VM on Management subnet for remote management
+      - Set up with Rustdesk behind TOTP
+    - Torrent  
+      - Windows 11
+  - Containers LXC
+    - ActualBudget
+      - Configured with SimpleFIN bridge
+    - Paperless-ngx
+    - Pterodactyl Panel
+    - Pihole
+      - DNS filtering
+      - Running all green block lists on https://firebog.net/
+    - Samba
+      - Shares out ZFS pools to VMs
+    - Unifi Network Controller
+    - LanCache
+      - Caches Steam game downloads
