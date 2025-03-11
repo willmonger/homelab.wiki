@@ -14,6 +14,10 @@ Site A:
       - PHP 8.3
       - Local SQL service
       - Local Redis service
+      - Applications
+        - Password Manager
+        - Memories
+        - OTP Manager
     - Remote Desktop Server
       - Windows Server 2022
       - Experimental VM for Session and VDI based RDPs.
@@ -27,6 +31,12 @@ Site A:
       - Set up with Rustdesk behind TOTP
     - Torrent  
       - Windows 11
+      - Locked down VLAN.
+      - RustDesk w/ TOTP for access.
+      - External USB drive for Torrents.
+      - Private Internet Access VPN
+        - Advanced Kill Switch
+        - Multi-hop and Obfuscation
   - Containers LXC
     - ActualBudget
       - Configured with SimpleFIN bridge
@@ -36,7 +46,8 @@ Site A:
       - DNS filtering
       - Running all green block lists on https://firebog.net/
     - Samba
-      - Shares out ZFS pools and storage drives to VMs
+      - Shares out ZFS pools and storage drives to VMs.
     - Unifi Network Controller
+      - Management of APs.
     - LanCache
       - Caches Steam game downloads
