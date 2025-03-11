@@ -17,7 +17,7 @@ Site A:
 - Proxmox server
   - Case: SilverStone Technology RM43-320-RS 4U
   - Motherboard: Supermicro X11DPH-T Intel C622
-  - CPU: 2x INTEL XEON PROCESSOR GOLD 6152
+  - CPU: 2x INTEL XEON PROCESSOR GOLD 6152 (44 cores 88 threads)
   - CPU FAN: 2x Noctua NH-D9 DX-3647 4U
   - RAM: 8x32GB = 256GB Crucial PC4-21300 2666MHz RDIMM
   - Storage: 
