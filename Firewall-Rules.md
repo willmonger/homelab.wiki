@@ -10,6 +10,8 @@ Printers
 ![image](https://github.com/user-attachments/assets/d2b38b37-ab67-4394-8c8c-1f74f9dbdebd)
 
 Restricted
+- Lock down experimentation VLAN.
+
 ![image](https://github.com/user-attachments/assets/b6873e27-96d3-4219-b1eb-79b889227fe0)
 
 Torrent
