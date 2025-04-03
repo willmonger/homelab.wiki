@@ -1,4 +1,4 @@
-The following rules are a work in progress. I'm always fine tuning.
+The following rules are a work in progress. I'm always fine tuning. Open to suggestions as I'm still learning.
 
 Clients
 ![image](https://github.com/user-attachments/assets/53416444-c5a7-4a2a-842e-47caa1df40ad)
