@@ -5,6 +5,7 @@ Site A <---> Site B
 - Suricata 
 
 Site A VLANS:
+- Restricted (9) 10.0.9.0/24 (For testing purposes)
 - Clients (10) 10.0.10.0/24
 - Guest (20) 10.0.20.0/24
 - Management (30) 10.0.30.0/24
