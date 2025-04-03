@@ -1,4 +1,4 @@
-The following rules are a work in progress. I'm always fine tuning. Open to suggestions as I'm still learning. You'll notice redundant rules across the VLANs. In particular, the block for Management. I may end up figuring out a floating rule for that.
+The following rules are a work in progress. I'm always fine tuning. Open to suggestions as I'm still learning. You'll notice redundant rules across the VLANs. In particular, the block for Management.
 
 Clients
 ![image](https://github.com/user-attachments/assets/53416444-c5a7-4a2a-842e-47caa1df40ad)
