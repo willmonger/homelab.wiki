@@ -13,7 +13,8 @@ Restricted
 ![image](https://github.com/user-attachments/assets/b6873e27-96d3-4219-b1eb-79b889227fe0)
 
 Torrent
-Rule for SMB is for an isolated drive on the file server dedicated for torrents which can only be accessed by a particular AD account.
+- Rule for SMB is for an isolated drive on the file server dedicated for torrents which can only be accessed by a particular AD account.
+
 ![image](https://github.com/user-attachments/assets/dd470c21-6dc8-4b2f-aaee-feba8e626788)
 
 Site B Site-to-site Tunnel
