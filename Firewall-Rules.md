@@ -6,6 +6,12 @@ Clients
 Guests
 ![image](https://github.com/user-attachments/assets/3dbfbc34-b6f6-45ce-b5e0-486df2dee50e)
 
+Management
+![image](https://github.com/user-attachments/assets/97bc9dc1-ee60-444c-be90-c2e0cc44e777)
+
+Servers
+![image](https://github.com/user-attachments/assets/fac9d5c5-6651-4d5f-95f8-f227ed7a050a)
+
 Printers
 ![image](https://github.com/user-attachments/assets/d2b38b37-ab67-4394-8c8c-1f74f9dbdebd)
 
