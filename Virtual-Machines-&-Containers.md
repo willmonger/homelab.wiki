@@ -4,7 +4,8 @@ Site A:
   - Virtual Machines  
     - 2x Domain Controllers
       - Windows Server 2022
-      - Forwarders set to Google and Pihole
+      - Forwarders set to Pihole
+      - A records and CNAME records for Nginx Proxy Manager
     - Fileserver
       - Windows Server 2022
       - SMB shares and print server.
@@ -38,6 +39,11 @@ Site A:
         - Advanced Kill Switch
         - Multi-hop and Obfuscation
   - Containers LXC
+    - Certificate Authority
+      - Ubuntu
+      - OpenSSL
+    - Nginx Proxy Manager
+      - Using certificates generated from CA container.
     - ActualBudget
       - Configured with SimpleFIN bridge
     - Paperless-ngx
