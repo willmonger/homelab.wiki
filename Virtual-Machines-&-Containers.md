@@ -44,6 +44,8 @@ Site A:
       - OpenSSL
     - Nginx Proxy Manager
       - Using certificates generated from CA container.
+    - Vault Warden
+      - Password and OTP
     - ActualBudget
       - Configured with SimpleFIN bridge
     - Paperless-ngx
